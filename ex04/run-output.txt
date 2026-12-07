@@ -1,0 +1,187 @@
+root@rikkei-lab:/quickbite-project# docker compose up -d --build
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.18kB done
+#1 DONE 0.0s
+
+#2 [quickbite-order internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 227B done
+#2 DONE 0.1s
+
+#3 [quickbite-order internal] load metadata for docker.io/library/eclipse-temurin:17-jre-alpine
+#3 ...
+
+#4 [quickbite-user internal] load build definition from Dockerfile
+#4 transferring dockerfile: 227B done
+#4 DONE 0.1s
+
+#5 [quickbite-notification internal] load build definition from Dockerfile
+#5 transferring dockerfile: 227B done
+#5 DONE 0.2s
+
+#6 [quickbite-restaurant internal] load build definition from Dockerfile
+#6 transferring dockerfile: 227B done
+#6 DONE 0.2s
+
+#3 [quickbite-restaurant internal] load metadata for docker.io/library/eclipse-temurin:17-jre-alpine
+#3 DONE 1.0s
+
+#7 [quickbite-order internal] load .dockerignore
+#7 transferring context: 193B done
+#7 DONE 0.1s
+
+#8 [quickbite-restaurant internal] load .dockerignore
+#8 transferring context: 193B done
+#8 DONE 0.2s
+
+#9 [quickbite-user internal] load .dockerignore
+#9 transferring context: 193B done
+#9 DONE 0.1s
+
+#10 [quickbite-user internal] load build context
+#10 ...
+
+#11 [quickbite-notification internal] load .dockerignore
+#11 transferring context: 193B done
+#11 DONE 0.3s
+
+#12 [quickbite-notification 1/3] FROM docker.io/library/eclipse-temurin:17-jre-alpine@sha256:2b4113ae80e31f103b284dd3bc3e008add670cf8555417b5b289fa1128f2f0a3
+#12 resolve docker.io/library/eclipse-temurin:17-jre-alpine@sha256:2b4113ae80e31f103b284dd3bc3e008add670cf8555417b5b289fa1128f2f0a3 0.1s done
+#12 DONE 0.1s
+
+#10 [quickbite-user internal] load build context
+#10 transferring context: 53.89MB 0.5s done
+#10 DONE 0.6s
+
+#13 [quickbite-order internal] load build context
+#13 transferring context: 53.88MB 0.4s done
+#13 DONE 0.5s
+
+#14 [quickbite-order 2/3] WORKDIR /app
+#14 CACHED
+
+#15 [quickbite-notification internal] load build context
+#15 transferring context: 53.88MB 0.5s done
+#15 DONE 0.6s
+
+#16 [quickbite-restaurant internal] load build context
+#16 transferring context: 53.88MB 0.5s done
+#16 DONE 0.7s
+
+#17 [quickbite-notification 3/3] COPY build/libs/*.jar app.jar
+#17 ...
+
+#18 [quickbite-order 3/3] COPY build/libs/*.jar app.jar
+#18 DONE 0.4s
+
+#19 [quickbite-order] exporting to image
+#19 exporting layers
+#19 ...
+
+#20 [quickbite-user 3/3] COPY build/libs/*.jar app.jar
+#20 DONE 0.5s
+
+#21 [quickbite-restaurant 3/3] COPY build/libs/*.jar app.jar
+#21 DONE 0.6s
+
+#17 [quickbite-notification 3/3] COPY build/libs/*.jar app.jar
+#17 DONE 0.7s
+
+#22 [quickbite-user] exporting to image
+#22 exporting layers 2.3s done
+#22 exporting manifest sha256:275ba65ad2fa8b627d44dba25c7eff1788ec141c951d8e990cbecaca3c9dde70
+#22 exporting manifest sha256:275ba65ad2fa8b627d44dba25c7eff1788ec141c951d8e990cbecaca3c9dde70 0.1s done
+#22 exporting config sha256:e33bd743dd78f141796fa1f39c75d00185019df91e29c80342378c4d690e821d
+#22 exporting config sha256:e33bd743dd78f141796fa1f39c75d00185019df91e29c80342378c4d690e821d 0.2s done
+#22 ...
+
+#19 [quickbite-order] exporting to image
+#19 exporting layers 1.9s done
+#19 exporting manifest sha256:5d37c4e52ccc67344d8c42b37253748af7451a461861aecde71c8a356ce8a337 0.0s done
+#19 exporting config sha256:ee82aeaec0d0e0f87acc5737264860b4da93029cd51dceee485c62a71fa65e65 0.0s done
+#19 exporting attestation manifest sha256:21ca112ac31ed14ca1f49f31b74259abc41bca24c203a2125c27a8236bf14a2f 0.3s done
+#19 exporting manifest list sha256:bc868dddef2798951ee31a90c985d748c36b11a7f43d95b51bb51ebac8b7f786 0.1s done
+#19 naming to docker.io/library/quickbite-order-service:latest 0.1s done
+#19 unpacking to docker.io/library/quickbite-order-service:latest 0.5s done
+#19 DONE 3.1s
+
+#22 [quickbite-user] exporting to image
+#22 exporting attestation manifest sha256:8783e49f94dfd9097cfd478354740a300b79eabe120886616271b2643d4b040a
+#22 exporting attestation manifest sha256:8783e49f94dfd9097cfd478354740a300b79eabe120886616271b2643d4b040a 0.4s done
+#22 exporting manifest list sha256:1794c90482437e8dd3b5a1ff3eb1214b0de7b2e0d527d48c27bcf51c4d8c265f
+#22 exporting manifest list sha256:1794c90482437e8dd3b5a1ff3eb1214b0de7b2e0d527d48c27bcf51c4d8c265f 0.2s done
+#22 naming to docker.io/library/quickbite-user-service:latest 0.1s done
+#22 unpacking to docker.io/library/quickbite-user-service:latest
+#22 unpacking to docker.io/library/quickbite-user-service:latest 0.3s done
+#22 DONE 3.7s
+
+#23 [quickbite-notification] exporting to image
+#23 exporting layers 2.3s done
+#23 exporting manifest sha256:bee481cba852ec98422d5e8d53e4b9a9587223425032f4373892cb506c100faa 0.1s done
+#23 exporting config sha256:df6a7e933b9d927e98621c30f0e068e90ae63f78ab6f45bf11ba71cafbeb396b 0.2s done
+#23 exporting attestation manifest sha256:9e5db45b9ec8a068b9b1128d7de7125ad717a747f6909fe01d52c0cb0b948429 0.3s done
+#23 exporting manifest list sha256:1799fcca2b72b88230e053d78b440f43790cab1309d5dd72bfcb07bc09dab10a 0.1s done
+#23 naming to docker.io/library/quickbite-notification-service:latest 0.0s done
+#23 unpacking to docker.io/library/quickbite-notification-service:latest
+#23 unpacking to docker.io/library/quickbite-notification-service:latest 0.4s done
+#23 DONE 3.8s
+
+#24 [quickbite-restaurant] exporting to image
+#24 exporting layers 2.2s done
+#24 exporting manifest sha256:d939d512110b0d8f472e89de5347fbbd51dd3abb97b74b7166731de40c8aaffe 0.2s done
+#24 exporting config sha256:dc1a136cc2219099355928c96f80617fefb9c938ec09166827f717068d6db0e7 0.2s done
+#24 exporting attestation manifest sha256:4e936ba389dfb696b36d0bc4e0ee7f84691c216569509ffd1cb3fc70d9639191 0.4s done
+#24 exporting manifest list sha256:bbdee34cabacb7e4beb4ee7bddfb12bff06592ff37ca62dc582b526012773b3f 0.1s done
+#24 naming to docker.io/library/quickbite-restaurant-service:latest 0.1s done
+#24 unpacking to docker.io/library/quickbite-restaurant-service:latest 0.4s done
+#24 DONE 3.7s
+
+#25 [quickbite-order] resolving provenance for metadata file
+#25 ...
+
+#26 [quickbite-restaurant] resolving provenance for metadata file
+#26 DONE 0.2s
+
+#25 [quickbite-order] resolving provenance for metadata file
+#25 DONE 0.5s
+
+#27 [quickbite-user] resolving provenance for metadata file
+#27 DONE 0.5s
+
+#28 [quickbite-notification] resolving provenance for metadata file
+#28 DONE 0.0s
+ quickbite-user-service:latest  Built
+ quickbite-notification-service:latest  Built
+ quickbite-order-service:latest  Built
+ quickbite-restaurant-service:latest  Built
+ Container quickbite-order  Creating
+ Container quickbite-notification  Creating
+ Container quickbite-restaurant  Creating
+ Container quickbite-user  Creating
+ Container quickbite-order  Created
+ Container quickbite-notification  Created
+ Container quickbite-restaurant  Created
+ Container quickbite-user  Created
+ Container quickbite-restaurant  Starting
+ Container quickbite-notification  Starting
+ Container quickbite-user  Starting
+ Container quickbite-order  Starting
+ Container quickbite-user  Started
+ Container quickbite-order  Started
+ Container quickbite-notification  Started
+ Container quickbite-restaurant  Started
+root@rikkei-lab:/quickbite-project# sleep 25; docker compose ps --format "table {{.Name}}\t{{.Status}}"
+NAME                     STATUS
+quickbite-notification   Up 25 seconds
+quickbite-order          Up 25 seconds
+quickbite-restaurant     Up 25 seconds
+quickbite-user           Up 25 seconds
+root@rikkei-lab:/quickbite-project# docker exec -it quickbite-db psql -U postgres -d quickbite_user_db -c "\dt"
+             List of relations
+ Schema |      Name      | Type  |  Owner   
+--------+----------------+-------+----------
+ public | user_addresses | table | postgres
+ public | user_wallets   | table | postgres
+ public | users          | table | postgres
+(3 rows)
+
